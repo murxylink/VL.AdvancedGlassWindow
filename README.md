@@ -11,7 +11,7 @@ Render 3D scenes and 2D graphics over your desktop, with optional mouse click-th
 
 ## Installation
 
-Once the package is published, open **Manage NuGets → Commandline** in vvvv and run:
+Open **Manage NuGets → Commandline** in vvvv and run:
 
 ```text
 nuget install VL.AdvancedGlassWindow
