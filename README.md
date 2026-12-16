@@ -62,5 +62,4 @@ Open the Skia help patch for a complete example.
 
 ## Credits
 
-1. [**murxylink**](https://github.com/murxylink) — VL.AdvancedGlassWindow, gamma 7.4 adaptation, integration and testing.
-2. [**torinos-yt**](https://github.com/torinos-yt) — author of the original [VL.GlassWindow](https://github.com/torinos-yt/VL.GlassWindow) library.
+1. [**torinos-yt**](https://github.com/torinos-yt) — author of the original [VL.GlassWindow](https://github.com/torinos-yt/VL.GlassWindow) library.
